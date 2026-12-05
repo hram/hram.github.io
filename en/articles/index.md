@@ -19,7 +19,7 @@ Original articles in Russian: [Статьи]({{ '/articles/' | relative_url }}).
 
 A growing reference for work, side projects, hobbies, and family tasks, with examples and links to open-source repositories.
 
-[Read in Russian]({{ '/articles/mcp-overview/' | relative_url }}){: .btn .btn-blue }
+[Read the article]({{ '/en/articles/mcp-overview/' | relative_url }}){: .btn .btn-blue }
 
 ## How I stopped reviewing every draft of a Remotion video
 
