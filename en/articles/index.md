@@ -15,6 +15,12 @@ Real-world engineering case studies about building software with coding agents: 
 
 Original articles in Russian: [Статьи]({{ '/articles/' | relative_url }}).
 
+## The MCP tools I use
+
+A growing reference for work, side projects, hobbies, and family tasks, with examples and links to open-source repositories.
+
+[Read in Russian]({{ '/articles/mcp-overview/' | relative_url }}){: .btn .btn-blue }
+
 ## How I stopped reviewing every draft of a Remotion video
 
 How I use my Remotion MCP App fork to let the agent spot and fix visual issues frame by frame before handing me the MP4 it has reviewed.
