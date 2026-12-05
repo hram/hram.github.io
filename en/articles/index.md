@@ -15,6 +15,14 @@ Real-world engineering case studies about building software with coding agents: 
 
 Original articles in Russian: [Статьи]({{ '/articles/' | relative_url }}).
 
+## Agents Can Lie. Checks Don’t.
+
+How I turn architecture review feedback into executable rules that a coding agent can run through MCP and CI can enforce with the same CLI.
+
+[Read the article]({{ '/en/articles/architecture-check-mcp/' | relative_url }}){: .btn .btn-blue }
+
+[architecture-check-mcp on GitHub](https://github.com/hram/architecture-check-mcp)
+
 ## The MCP tools I use
 
 A growing reference for work, side projects, hobbies, and family tasks, with examples and links to open-source repositories.
