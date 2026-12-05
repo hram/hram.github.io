@@ -33,6 +33,7 @@ nav_exclude: true
 | Проверить связку Android и backend | **Android Dev Bridge**, **MockServer** | Bridge помогает направить запросы устройства на локальный backend и проверить маршрут. MockServer задаёт ожидаемый ответ и позволяет проверить, какой запрос пришёл. | [MockServer](https://github.com/mock-server/mockserver-monorepo) |
 | Разобрать падение или жалобу | **Firebase Crashlytics**, **Feedback Reports** | Находит группу падений и её события в Crashlytics, читает пользовательский репорт и доступный лог, связывает репорт с Jira. | — |
 | Найти запрос в логах и посмотреть метрики | **Kibana**, **Observability**, **Service Card** | Kibana ищет события, в том числе по `trace_id`. Observability возвращает временной ряд по запросу метрик. Service Card помогает соотнести URL с сервисом. | — |
+| Посчитать события приложения по выгрузке аналитики | **BigQuery Analytics MCP** | Выполняет запросы `SELECT` и `WITH` к BigQuery, в том числе к выгрузкам Firebase Analytics / GA4. Например, может посчитать события за завершившийся день. Запрос создаёт тарифицируемое задание в BigQuery. | [BigQuery Analytics MCP](https://github.com/hram/bigquery-analytics-mcp) |
 | Найти артефакт или обновить конфигурацию сервиса | **Nexus**, **Vault** | Nexus ищет сборки и другие артефакты. Vault работает с разрешёнными записями в хранилище секретов. | — |
 | Найти обсуждение или письмо | **Mattermost**, **Outlook Mail** | Ищет сообщения и письма, читает нужную переписку. У этих интеграций есть и операции отправки. | — |
 
